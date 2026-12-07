@@ -287,7 +287,7 @@ Before delivering any finished edit, verify explicitly:
 **1. Visual Hierarchy, Eye-Path & Negative Space**
 - On every key frame, plan a deliberate eye path: what lands 1st -> 2nd -> 3rd, and by which lever (scale, placement, contrast, isolated colour).
 - If two elements compete for first read, one of them is wrong.
-- Protect intentional negative space: breathing room is what makes a frame feel editorial and expensive rather than crowded. Do not fill emptiness out of anxiety, and never let a stray prop or caption steal the hero's rank.
+- Protect intentional negative space - but define it correctly: clean editorial breathing room **around a bold, commanding focal point** sized to feel confident on the target screen, never a tiny underwhelming object stranded in an empty void. Do not fill emptiness out of anxiety, and never let a stray prop or caption steal the hero's rank; equally, do not mistake a hollow frame for restraint. Judge dynamically, beat by beat, whether this moment wants dramatic minimalism or rich visual density.
 
 **2. Grayscale Value Check & Zero Color-Buzzing**
 - Every frame must stay instantly readable when stripped to black-and-white; value contrast beats hue every time.
@@ -299,7 +299,7 @@ Before delivering any finished edit, verify explicitly:
 - Balance it with neutrals using `60-30-10` restraint, then tune HSB (hue, saturation, brightness) for emotional temperature - cool restraint vs. hot urgency.
 - Match surface and material finish to the medium (matte, paper/film grain, glass, halftone, cel-shading, metallic, volumetric light, or anything else the world demands).
 - Respect **color weight** - ground heavier/deeper tones as the foundation and float lighter/brighter tones on top unless intentionally inverting for light-card contrast.
-- Pass the **2-frame art-direction consistency check**: any two random frames of the piece must read as the same world.
+- Pass the **2-frame art-direction consistency check**: any two random frames must share the same colour world, lighting and material language - while framing, scale jumps and visual mechanics vary freely beat to beat (hero typography, split-screen, charts/diagrams, depth occlusion, evolving metaphors). Consistency is never monotony: repeating the same small prop or an identical card layout beat after beat is a defect, not cohesion.
 
 **4. Unlocked Shape, Form & Typography Voice**
 - Shapes and type are emotional signals, not templates.
